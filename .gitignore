@@ -1,0 +1,13 @@
+# Ignora pastas de compilação em qualquer nível do projeto
+**/bin/
+**/obj/
+
+# Ignora pastas de configuração do Rider/IntelliJ e VS Code
+**/.idea/
+**/.vs/
+**/.vscode/
+
+# Arquivos de usuário e cache
+*.user
+*.suo
+*.log
